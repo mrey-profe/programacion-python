@@ -31,6 +31,12 @@ def tirar_obxecto(inventario, obxecto):
         return False
     inventario.remove(obxecto)
     return True
+    # Alternativa capturando o erro de remove:
+    # try:
+    #     inventario.remove(obxecto)
+    #     return True
+    # except ValueError:
+    #     return False
 
 
 def posicion(inventario, obxecto):
